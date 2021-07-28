@@ -1,0 +1,6 @@
+Dan Castillo
+28 July 2021
+
+**HELP DESK SUPPORT ROLES**
+
+The IT staff are charged with the critical behind-the-scenes role of keeping the servers and network infrastructure operational. The help desk is typically how the customer interfaces with the IT staff. Therefore, its important that the help desk professional acts accordingly in order to represent the organization they work for well. The primary function of the help desk is to resolve problems. Technical knowledge is important but equally so is the ability to communicate well. Help desk professionals need to be equipped with a wide variety of both hard and soft skills. Hard skills are technical, security, troubleshooting, and business related. Soft skills refer to communication, personal, writing, and training skills. The ability to think critically is also necessary to be an IT professional. In order to think critically, you have to reflect on prior experience, ask logical questions, look at different perspectives, and consider the existing evidence. Sometimes a simple flow chart can help answer less complicated problems. For more complicate problems though, its best to gather as much information as possible and then problem solve from there utilizing the full help desk professional's tool belt. 
