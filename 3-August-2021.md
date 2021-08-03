@@ -1,0 +1,7 @@
+**Powershell**
+
+Powershell is the Microsoft version of the command line. It's also a scripting language with the focus of automating things. The scripts created in powershell can initiate both small and large operations. Compared to other computer languages that make things, Powershell does things. Powershell is used by systems and network administrators, systems engineers, site reliability engineers, cloud  and systems architects, and systems development engineers. Engineers typically prefer windows or linux scripting languages. Bash is the language used in Linux and powershell is used in windows. Bash utilizes strings in typical operations which are easy to spread to other places, while powershell uses cammandlets or objects which are not. It would be important to learn powershell because you can reduce mistakes by perfecting automations, which also streamline processes. Powershell knowledge also makes you versatile as an employee. It just takes some time and investment to learn. 
+
+**Powershell for Hacking**
+
+Hackers seem to be utilizing automated scripts more and more, instead of malware. This makes the protections in place through administrative permissions slightly less effective. The powershell script, when used by the bad guys, aims at stealing information rather than trying to obtain financial gains. Malicious code, injected by powershell scripting, is harder to detect by the PC's antivirus. Misconfigurations also make information susceptible to being obtain in this way. 
