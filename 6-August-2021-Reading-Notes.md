@@ -1,0 +1,3 @@
+**VEEAM**
+
+Veeam is a backup tool for virtual machines. There are several new features that expand the users ability to back up files and VM machine states. The VeeamZIP, for example, allows you to backup running VMs and simplifies the process for doing so. Data recovery is achieved through restoring VM files, restoring VMs, restoring VM disks, or restoring guest OS files. The quick Migration feature allows the user to move running VMs to new data storage locations. The additional features offer native tape support (which allow for storage on tape drives), support for VMware vCloud Director, Microsoft SharePoint and Exchange recovery tools, increased functionality of virtual disks, and  increased CPU efficiency due to a reduction of server usage.   
