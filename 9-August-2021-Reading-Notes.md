@@ -1,0 +1,7 @@
+**SSD Data Recovery**
+
+SSDs are much quieter than HDDs. They do have read/write cycle limits and it's important to know the indications. a Bad Block may be one of those indicators. Also, the SSD may fail when trying to save, read, or move files. Applications will sometimes crash or have issues running too. There is a certain kind of software that can check for physical issues like Bad Blocks. When found, the best thing to do is backup important files and replace the SSD. In some cases, the SSD may not need to be replaced. Some non-replacement corrections include: Power cycling the SSD, idling in the boot menu, updating SSD firmware, or updating drivers. If the failed SSD status is not detected, it is possible to lose data permanently. It would be wise to utilize software that monitors and keeps track of SSD health when using SSDs. 
+
+**DBAN**
+
+DBAN stands for Darik's Boot And Nuke. DBAN is basically a program that will completely delete all files on a hard drive. It has to be downloaded as an ISO file first, typically to a flash drive or CD. The next step is to boot into the device with the DBAN program. The program does not allow the use of a mouse and must be controlled with the keyboard. The function keys come into play here. There are a few different methods for erasing the data. The erasing mode can be customized with Interactive Mode. Once the erasing process has been initiated, it cannot be stopped. If the operation was successful, the program will indicate by providing a screen that says so. 
