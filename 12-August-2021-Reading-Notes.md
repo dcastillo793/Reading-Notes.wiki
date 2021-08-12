@@ -1,0 +1,3 @@
+**Amazon EC2 cloud**
+
+The concept of virtualization is nothing new, at least for the last 2 decades or so. It would seem that the main difference between a traditional setup and a virtual setup is the fact that the virtual setup allows for multiple operating systems to run various applications at the cost of the host system's resources. In the traditional architecture there is only one operating system using the host PC's resources. The Amazon EC2 model provides virtualization as a service. The AMI portion works within the EC2 as a virtual appliance. Some of this article is a bit hard to follow if I'm being honest. I have no idea what's going on in these diagrams... (the AWS Cloud Practitioner Essentials reading wouldn't let me access it without being an employee)
